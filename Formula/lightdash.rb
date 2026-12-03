@@ -1,23 +1,23 @@
 class Lightdash < Formula
   desc "CLI for the Lightdash BI platform"
   homepage "https://github.com/lightdash/lightdash"
-  version "3.507.0"
+  version "3.507.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/lightdash/lightdash/releases/download/3.507.0/lightdash-cli-3.507.0-macos-arm64.tar.gz"
-      sha256 "7231cd5856b5cd855f75a720720ad8e8d15fc0087b17b32c521ed88119fc9bca"
+      url "https://github.com/lightdash/lightdash/releases/download/3.507.1/lightdash-cli-3.507.1-macos-arm64.tar.gz"
+      sha256 "d2320025560732ef7a52a85b5a31e0b23e00dd4bb011c103db886f7f38b2f5f5"
     end
     on_intel do
-      url "https://github.com/lightdash/lightdash/releases/download/3.507.0/lightdash-cli-3.507.0-macos-x64.tar.gz"
-      sha256 "49323da705686b69ccb923454a031f8e8d158269112b8cb2981896226a78e978"
+      url "https://github.com/lightdash/lightdash/releases/download/3.507.1/lightdash-cli-3.507.1-macos-x64.tar.gz"
+      sha256 "d97b0332a34eed4fbaf5d311181f4752962e34995050faa4f27886d346a416bf"
     end
   end
 
   on_linux do
-    url "https://github.com/lightdash/lightdash/releases/download/3.507.0/lightdash-cli-3.507.0-linux-x64.tar.gz"
-    sha256 "d078f40ec2f1d2c2f6c5c9abfdcad84afd1f5215b242fe1f930d9fcc739df6ab"
+    url "https://github.com/lightdash/lightdash/releases/download/3.507.1/lightdash-cli-3.507.1-linux-x64.tar.gz"
+    sha256 "6e63c3e43e95ab35c65ef3ba5853e65e4da97296b2830b682d59bb4c2255321a"
 
     depends_on arch: :x86_64
   end
